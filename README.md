@@ -1,16 +1,35 @@
-## Hi there 👋
+# 👋 Hola, soy Antonio
 
-<!--
-**AntonioGL7/AntonioGL7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy estudiante en proceso de acceso al Grado Superior de Desarrollo de Aplicaciones Web (DAW).
+Estoy construyendo mi perfil como desarrollador web, centrándome en bases sólidas y proyectos bien estructurados.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Stack técnico
+**Lenguajes:** JavaScript, SQL  
+**Frontend:** HTML, CSS, React, Next.js  
+**Backend:** Node.js, Express  
+**Bases de datos:** PostgreSQL, Prisma  
+**Herramientas:** Git, GitHub, VS Code
+
+---
+
+## 🚧 En qué estoy trabajando ahora
+Actualmente estoy:
+- Preparando mi portfolio de desarrollo web
+- Reforzando buenas prácticas de estructura y control de versiones
+- Desarrollando proyectos progresivos que iré publicando en este perfil
+
+Mi prioridad es la **calidad del código y la comprensión real**, no la cantidad de repositorios.
+
+---
+
+## 📌 Proyectos
+- 🛒 **Tienda online (en desarrollo)** – E-commerce con autenticación, roles y carrito persistente
+- 🔧 **Proyecto backend (próximamente)** – API REST con modelado de datos y validaciones
+
+---
+
+## 📫 Contacto
+- GitHub: https://github.com/AntonioGL7
+- Email: gonzalezlopezantonio7@gmail.com
